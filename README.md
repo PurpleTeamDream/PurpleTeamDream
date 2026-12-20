@@ -4,7 +4,7 @@ Security Engineer | Endpoint Security & Automation
 
 I engineer endpoint detection and response (EDR) and antivirus protection for more than 1,000 systems. I use PowerShell to build security tools and am exploring how APIs can help security teams monitor endpoint health at scale.
 
-LinkedIn · Verify my CISSP
+[LinkedIn](https://www.linkedin.com/in/avery-brennen/)
 
 ## Featured project
 
