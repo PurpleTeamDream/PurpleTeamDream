@@ -1,23 +1,22 @@
-<h1>Hi, I'm Avery! </h1>
+# Avery Brennen, CISSP
 
-<h2>👨‍💻 Cybersecurity Projects:</h2>
+Security Engineer | Endpoint Security & Automation
 
-  - [File Integrity Monitor with Target Folder Selection](https://github.com/PurpleTeamDream/File-Integrity-Monitor)
+I engineer endpoint detection and response (EDR) and antivirus protection for more than 1,000 systems. I use PowerShell to build security tools and am exploring how APIs can help security teams monitor endpoint health at scale.
 
-<h2>🛡️ Certifications </h2>
+LinkedIn · Verify my CISSP
 
-- [Certified Information Systems Security Professional](https://www.credly.com/badges/2d27bd2e-c40f-46c9-a616-30c0f5455ca2/linked_in?t=spqawn)
+## Featured project
 
-<h3>👨‍💻 LinkedIn Profile: </h3>
+### File Integrity Monitor
 
-- [Information Security Administrator, Avery Brennen](https://www.linkedin.com/in/avery-brennen/)
+This PowerShell script records a SHA-512 baseline for files in a selected folder. It then compares the folder against that baseline and reports new, modified, and deleted files in the console.
 
-<h4>‼️More about me </h4>
+One engineering challenge I'm interested in is how to report a change once while keeping it visible until someone reviews it. The current script checks every second and can repeat the same alert.
 
-- 🔭 I’m currently working on engineering EDR and Standard Antivirus for over 1,000 systems.
-- 🌱 I’m currently learning: Programming, APIs, and Quantum Cryptography
-- 👯 I’m looking to collaborate on: Content and CTFs
-- 🤔 I’m looking for help with: Growing my community and increasing my collaboration with Cybersecurity professionals.
-- 💬 Ask me about: Building computers
-- 📫 How to reach me: abrennen20@gmail.com
-- ⚡ Fun fact: I beat the market by 30% for three years.
+## What I'm exploring
+
+- Endpoint health — How can we tell when an endpoint stops reporting or falls behind on protection updates?
+- Detection engineering — How can we use sample events to test whether a detection catches the intended behavior?
+
+I enjoy building PCs and welcome collaboration on security automation and capture-the-flag challenges.
