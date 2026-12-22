@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160"><title>PurpleTeamDream</title><defs><linearGradient id="line"><stop stop-color="#9157ff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><path d="M80 7L144 31V76Q144 124 80 154Q16 124 16 76V31Z" fill="#171330" stroke="url(#line)" stroke-width="6"/>
+<path d="M39 99V56H56A12 12 0 0 1 56 80H39M72 56H96M84 56V99M105 56V99Q128 99 128 78T105 56" fill="none" stroke="#f6f4ff" stroke-width="6" stroke-linejoin="round"/>
+<path d="M66 115L80 124L94 115" fill="none" stroke="#22d3ee" stroke-width="4"/></svg>

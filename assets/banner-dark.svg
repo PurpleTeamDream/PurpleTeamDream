@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250">
+<title>Avery Brennen, CISSP | Security Engineer</title>
+<defs><linearGradient id="line"><stop stop-color="#9157ff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<linearGradient id="bg"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#25194b"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.2" fill="#b89cff" opacity=".26"/></pattern></defs>
+<rect width="960" height="250" rx="18" fill="url(#bg)"/>
+<path fill="url(#dots)" d="M550 0H940V250H550Z"/>
+<g stroke="#b89cff" fill="none" opacity=".55">
+<circle cx="786" cy="125" r="102" stroke-dasharray="3 7"/>
+<path d="M566 70H642L697 125H895L949 71M624 204L675 153H876L928 205M693 9L736 52H862L895 19"/>
+</g>
+<circle cx="566" cy="70" r="4" fill="#67e8f9"/><circle cx="642" cy="70" r="4" fill="#67e8f9"/><circle cx="697" cy="125" r="4" fill="#67e8f9"/><circle cx="895" cy="125" r="4" fill="#67e8f9"/><circle cx="624" cy="204" r="4" fill="#67e8f9"/><circle cx="675" cy="153" r="4" fill="#67e8f9"/><circle cx="876" cy="153" r="4" fill="#67e8f9"/><circle cx="736" cy="52" r="4" fill="#67e8f9"/><circle cx="862" cy="52" r="4" fill="#67e8f9"/>
+<g transform="translate(706 45)"><path d="M80 7L144 31V76Q144 124 80 154Q16 124 16 76V31Z" fill="#171330" stroke="url(#line)" stroke-width="6"/>
+<path d="M39 99V56H56A12 12 0 0 1 56 80H39M72 56H96M84 56V99M105 56V99Q128 99 128 78T105 56" fill="none" stroke="#f6f4ff" stroke-width="6" stroke-linejoin="round"/>
+<path d="M66 115L80 124L94 115" fill="none" stroke="#22d3ee" stroke-width="4"/></g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="49" y="55" font-size="18" letter-spacing="4" font-weight="700" fill="#67e8f9">PURPLETEAMDREAM</text>
+<text x="45" y="126" font-size="60" font-weight="700" fill="#f8f8ff">Avery Brennen<tspan font-size="29" fill="#b89cff">  CISSP</tspan></text>
+<text x="49" y="177" font-size="31" font-weight="600" fill="#b89cff">Security Engineer</text>
+<text x="49" y="215" font-size="22" fill="#dad6ef">Endpoint Security &amp; Automation</text></g></svg>
